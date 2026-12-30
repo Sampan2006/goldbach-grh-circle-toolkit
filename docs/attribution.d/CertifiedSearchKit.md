@@ -2,6 +2,12 @@
 
 Adapted from the goldbach-lab team's FiniteSearch.Core
 (`lib-finite/FiniteSearch/Core.lean`, revision 1e9d8f527cace42efe87e037a9a7b202c9ac404d).
+The original implementation was developed in the private goldbach-lab
+repository. There is no public permalink for this revision. Its sole
+rights holder has agreed to release the adaptation and examples in this
+contribution under Apache-2.0. This permission covers the contributed
+files only.
+
 The graph and tile examples come from the same project. The independent
 Kimi review contributed the eight-queens model, the hint sequence, and
 the minimal-core prototype that motivated separate universes and an explicit
